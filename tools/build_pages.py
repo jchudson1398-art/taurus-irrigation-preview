@@ -178,10 +178,11 @@ about = '''<section class="intro"><div class="wrap split">
   <div class="reveal">
     <p class="eyebrow">Our beginnings</p>
     <h1>Lori Glidden wanted to get her hands dirty and revitalize Austin's landscapes.</h1>
+    <figure class="mobonly"><img src="assets/photos/lori-hat.jpg" alt="Lori Glidden, owner of Taurus Irrigation, smiling beside a garden trellis"><figcaption>Lori Glidden, owner-operator.</figcaption></figure>
     <p class="big">Taurus Irrigation was born.</p>
     <p>Lori, the local owner-operator of Taurus Irrigation, set out to create a woman-owned, get-er-done business that designs, installs, repairs and maintains irrigation systems. Her licensed and insured commercial and residential irrigation company has served the greater Austin metropolitan area since 2007.</p>
   </div>
-  <figure class="reveal"><img src="assets/photos/lori-hat.jpg" alt="Lori Glidden, owner of Taurus Irrigation, smiling beside a garden trellis"><figcaption>Lori Glidden, owner-operator.</figcaption></figure>
+  <figure class="reveal deskonly"><img src="assets/photos/lori-hat.jpg" alt="Lori Glidden, owner of Taurus Irrigation, smiling beside a garden trellis"><figcaption>Lori Glidden, owner-operator.</figcaption></figure>
 </div></section>
 
 <section class="teamshot"><img class="reveal" src="assets/photos/team-wide.jpg" alt="The four members of the Taurus Irrigation team standing together" loading="lazy"></section>

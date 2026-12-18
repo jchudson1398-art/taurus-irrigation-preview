@@ -222,3 +222,6 @@ figure{margin:0}figcaption{font-size:13px;color:var(--muted);margin-top:12px}
  .mobcontact a{font:700 15px/1 var(--sans);text-align:center;padding:16px 8px;border:1.5px solid var(--green)}
 }
 @media(max-width:420px){.logo img{height:46px}nav.main .btn{padding:14px 12px;font-size:14.5px}}
+
+.mobonly{display:none}
+@media(max-width:900px){.mobonly{display:block;margin:26px 0 6px}.deskonly{display:none}}
