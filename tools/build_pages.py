@@ -11,13 +11,13 @@ JOBBER = "https://clienthub.getjobber.com/client_hubs/b98403da-4b73-4b3d-b58d-b6
 NEW_CLIENT = JOBBER + "/public/work_request/new?source=social_media"
 EXISTING_CLIENT = JOBBER + "/login/new"
 
-NAV = [("services.html", "Services", "services"), ("services.html#irrigation", "Smart Water", ""),
-       ("services.html#lighting", "Lighting", ""), ("about.html", "Our Story", "about")]
+NAV = [("services.html", "Services", "services"), ("services.html#irrigation", "Smart Water", "water"),
+       ("services.html#lighting", "Lighting", "lighting"), ("about.html", "Our Story", "about")]
 
 
 def header(active):
     links = "".join(
-        f'<a href="{h}"{" aria-current=\"page\"" if key and key == active else ""}>{t}</a>' for h, t, key in NAV)
+        f'<a href="{h}" data-nav="{key}"{" aria-current=\"page\"" if key == active else ""}>{t}</a>' for h, t, key in NAV)
     return f'''<div class="topbar"><div class="wrap"><span>Locally owned · Austin, Texas · Since 2007</span><a href="tel:+15122330267">512.233.0267</a></div></div>
 <header class="site"><div class="wrap">
   <a class="logo" href="index.html" aria-label="Taurus Irrigation home"><img src="assets/logo.png" alt="Taurus Irrigation" width="1000" height="435"></a>
@@ -190,10 +190,10 @@ about = '''<section class="intro"><div class="wrap split">
 <section class="band sage" id="team"><div class="wrap">
   <div class="sechead reveal"><p class="eyebrow">Meet the team</p><h2>The people in your yard.</h2></div>
   <div class="people">
-    <figure class="reveal"><img src="assets/photos/portrait-lori.jpg" alt="Lori Glidden" loading="lazy"><figcaption><b>Lori Glidden</b><span>Owner-operator</span></figcaption></figure>
-    <figure class="reveal"><img src="assets/photos/portrait-zach.jpg" alt="Zach Coats" loading="lazy"><figcaption><b>Zach Coats</b><span>Taurus team</span></figcaption></figure>
-    <figure class="reveal"><img src="assets/photos/portrait-3.jpg" alt="Taurus Irrigation team member" loading="lazy"><figcaption><span>Taurus team</span></figcaption></figure>
-    <figure class="reveal"><img src="assets/photos/portrait-4.jpg" alt="Taurus Irrigation team member" loading="lazy"><figcaption><span>Taurus team</span></figcaption></figure>
+    <img class="reveal" src="assets/photos/portrait-lori.jpg" alt="Taurus Irrigation team member" loading="lazy">
+    <img class="reveal" src="assets/photos/portrait-zach.jpg" alt="Taurus Irrigation team member" loading="lazy">
+    <img class="reveal" src="assets/photos/portrait-3.jpg" alt="Taurus Irrigation team member" loading="lazy">
+    <img class="reveal" src="assets/photos/portrait-4.jpg" alt="Taurus Irrigation team member" loading="lazy">
   </div>
   <div class="duo">
     <img class="reveal" src="assets/photos/team-trees.jpg" alt="The Taurus Irrigation team standing together under trees" loading="lazy">
