@@ -212,7 +212,7 @@ about = '''<section class="intro"><div class="wrap split">
 <section class="band"><div class="wrap split center">
   <img class="reveal" src="assets/photos/crew-planting-tall.jpg" alt="Taurus crew member planting flowers along a fence" loading="lazy">
   <div class="reveal"><p class="eyebrow">On the job</p><h2>Hands-on, start to finish.</h2>
-    <p class="prose">From the first site visit to the final walkthrough, the same small crew does the work — and teaches you how to get the most out of your system along the way.</p>
+    <p class="prose">A small crew full of knowledge they're happy to share!</p>
     <a class="btn" href="services.html">See what we do</a></div>
 </div></section>'''
 page("about.html", "about", "Our Story — Taurus Irrigation (concept)",
