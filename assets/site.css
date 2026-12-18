@@ -226,4 +226,4 @@ figure{margin:0}figcaption{font-size:13px;color:var(--muted);margin-top:12px}
 .mobonly{display:none}
 @media(max-width:900px){.mobonly{display:block;margin:26px 0 6px}.deskonly{display:none}}
 
-.eyebrow.both::after{content:"";width:36px;height:1px;background:currentColor;opacity:.7}
+.eyebrow.both{gap:12px}.eyebrow.both::before{width:18px}.eyebrow.both::after{content:"";width:18px;height:1px;background:currentColor;opacity:.7}
