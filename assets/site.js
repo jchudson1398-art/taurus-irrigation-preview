@@ -12,20 +12,6 @@
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
   icon();
   }
-
-  // Services page: underline the menu item for the section in view
-  (function(){
-    var irr=document.getElementById('irrigation'),lit=document.getElementById('lighting'),faq=document.getElementById('faq');
-    if(!irr||!lit)return;
-    var links={};document.querySelectorAll('nav.main a[data-nav]').forEach(function(a){links[a.getAttribute('data-nav')]=a;});
-    function top(el){return el.getBoundingClientRect().top+window.scrollY;}
-    function spy(){
-      var y=window.scrollY+window.innerHeight*0.4,key='services';
-      if(faq&&y>=top(faq))key='services';else if(y>=top(lit))key='lighting';else if(y>=top(irr))key='water';
-      for(var k in links){if(k===key)links[k].setAttribute('aria-current','page');else links[k].removeAttribute('aria-current');}
-    }
-    window.addEventListener('scroll',spy,{passive:true});window.addEventListener('hashchange',function(){setTimeout(spy,60);});window.addEventListener('load',spy);spy();
-  })();
   var els=document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});

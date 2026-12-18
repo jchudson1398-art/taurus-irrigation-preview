@@ -11,9 +11,7 @@ JOBBER = "https://clienthub.getjobber.com/client_hubs/b98403da-4b73-4b3d-b58d-b6
 NEW_CLIENT = JOBBER + "/public/work_request/new?source=social_media"
 EXISTING_CLIENT = JOBBER + "/login/new"
 
-NAV = [("services.html", "Services", "services"), ("services.html#irrigation", "Smart Water", "water"),
-       ("services.html#lighting", "Lighting", "lighting"), ("about.html", "Our Story", "about"),
-       ("contact.html", "Contact", "contact")]
+NAV = [("services.html", "Services", "services"), ("about.html", "Our Story", "about"), ("contact.html", "Contact", "contact")]
 
 
 def header(active):
