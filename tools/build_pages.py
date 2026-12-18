@@ -123,7 +123,7 @@ services = hero("Services", "Irrigation, landscaping and lighting — done with 
           "rachio.jpg", "Rachio smart sprinkler controller beside a phone showing the Rachio app", small=True) + \
     row("drip", "Drip irrigation", "Drip installation &amp; conversion",
         "<p>Drip systems conserve water, resources and money. They water slowly and precisely at the roots, with virtually no evaporation. We install new drip systems and convert sprinkler zones to drip where it makes sense.</p>",
-        "crew-fence-bed.jpg", "Taurus crew member working in a planting bed along a cedar fence", flip=True, link=("drip-irrigation.html", "Learn more about drip irrigation")) + \
+        "drip-line.jpg", "Drip irrigation line releasing a drop of water onto mulch beneath a flowering plant", flip=True, link=("drip-irrigation.html", "Learn more about drip irrigation")) + \
     row("sprinkler", "Sprinkler systems", "Sprinkler system installation",
         "<p>Taurus Irrigation installs, repairs and services automatic sprinkler systems throughout Austin, from basic layouts to highly complex ones. A professional installation keeps your lawn beautiful and saves you money and time.</p>",
         "sprinkler-leaves.jpg", "Pop-up sprinkler head spraying across a lawn") + \
@@ -254,7 +254,7 @@ drip = hero("Drip irrigation", "Drip irrigation installation &amp; conversions",
             "Drip delivers water straight to the roots, where it is needed most.", "water-drop.jpg", "A water droplet landing in still water") + '''
 <section class="band"><div class="wrap split">
   <div class="prose reveal"><p class="big">Many Austin homes use a mix of traditional sprinkler heads and drip irrigation, and the trend keeps moving toward drip — especially as drought conditions continue and more customers see the importance of water conservation.</p>
-  <figure class="inlinefig"><img src="assets/photos/drip-bed.jpg" alt="Drip tubing laid through a planting bed" loading="lazy"><figcaption>Drip tubing in a planting bed.</figcaption></figure></div>
+  <figure class="inlinefig wide"><img src="assets/photos/drip-line.jpg" alt="Drip irrigation line releasing a drop of water onto mulch beneath a flowering plant" loading="lazy"></figure></div>
   <div>''' + qa([
     ("Why drip?", "<p>Drip irrigation conserves water, resources and money. The tubing emits water at a slow, consistent rate with virtually no evaporation, which eliminates the run-off that is common with sprinkler heads — especially ones that haven't been properly adjusted and maintained.</p>"),
     ("When should drip irrigation be used?", "<p>Drip is ideal for awkwardly shaped areas, trees, shrubs and gardens, and long narrow landscapes that traditional sprinklers would over-water.</p>"),
