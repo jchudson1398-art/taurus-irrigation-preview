@@ -12,6 +12,17 @@
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
   icon();
   }
+
+  // mobile menu
+  (function(){
+    var btn=document.querySelector('.menubtn'),panel=document.getElementById('mobnav');
+    if(!btn||!panel)return;
+    function set(open){panel.hidden=!open;btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    btn.addEventListener('click',function(){set(panel.hidden);});
+    panel.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden){set(false);btn.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>900&&!panel.hidden)set(false);});
+  })();
   var els=document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});

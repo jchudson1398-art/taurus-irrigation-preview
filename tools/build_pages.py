@@ -17,14 +17,23 @@ NAV = [("services.html", "Services", "services"), ("about.html", "Our Story", "a
 def header(active):
     links = "".join(
         f'<a href="{h}" data-nav="{key}"{" aria-current=\"page\"" if key == active else ""}>{t}</a>' for h, t, key in NAV)
+    moblinks = "".join(
+        f'<a href="{h}"{" aria-current=\"page\"" if key == active else ""}>{t}</a>' for h, t, key in NAV)
     return f'''<div class="topbar"><div class="wrap"><span>Locally owned · Austin, Texas · Since 2007</span><a href="tel:+15122330267">512.233.0267</a></div></div>
 <header class="site"><div class="wrap">
   <a class="logo" href="index.html" aria-label="Taurus Irrigation home"><img src="assets/logo.png" alt="Taurus Irrigation" width="1000" height="435"></a>
   <nav class="main" aria-label="Main">
     {links}
     <a class="btn solid" href="contact.html">Request Service</a>
+    <button type="button" class="menubtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobnav"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="close" d="M6 6l12 12M18 6L6 18"/></svg></button>
   </nav>
-</div></header>'''
+</div>
+<div class="mobnav" id="mobnav" hidden><div class="wrap">
+  <a href="index.html"{' aria-current="page"' if active == "home" else ""}>Home</a>
+  {moblinks}
+  <div class="mobcontact"><a href="tel:+15122330267">Call 512.233.0267</a><a href="sms:+15128831172">Text 512.883.1172</a></div>
+</div></div>
+</header>'''
 
 
 TOUCH = '''<section class="touch" id="contact"><div class="wrap split">
