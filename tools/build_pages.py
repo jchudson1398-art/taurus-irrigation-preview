@@ -12,7 +12,8 @@ NEW_CLIENT = JOBBER + "/public/work_request/new?source=social_media"
 EXISTING_CLIENT = JOBBER + "/login/new"
 
 NAV = [("services.html", "Services", "services"), ("services.html#irrigation", "Smart Water", "water"),
-       ("services.html#lighting", "Lighting", "lighting"), ("about.html", "Our Story", "about")]
+       ("services.html#lighting", "Lighting", "lighting"), ("about.html", "Our Story", "about"),
+       ("contact.html", "Contact", "contact")]
 
 
 def header(active):
@@ -41,7 +42,7 @@ FOOTER = '''<footer><div class="wrap">
   <div class="cols">
     <div><img src="assets/logo-footer.png" alt="Taurus Irrigation" width="1000" height="435"><div>Austin, Texas · Since 2007<br>Licensed &amp; insured · #16729</div></div>
     <div><h4>Explore</h4><ul><li><a href="services.html">Services</a></li><li><a href="drip-irrigation.html">Drip irrigation</a></li><li><a href="maintenance.html">Maintenance plans</a></li><li><a href="repairs.html">Repairs</a></li><li><a href="services.html#lighting">Outdoor lighting</a></li><li><a href="about.html">Our story</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li><a href="tel:+15122330267">Call 512.233.0267</a></li><li><a href="sms:+15128831172">Text 512.883.1172</a></li><li><a href="mailto:info@taurusirrigation.com">info@taurusirrigation.com</a></li><li><a href="contact.html">Request service</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+15122330267">Call 512.233.0267</a></li><li><a href="sms:+15128831172">Text 512.883.1172</a></li><li><a href="mailto:info@taurusirrigation.com">info@taurusirrigation.com</a></li><li><a href="contact.html">Contact page</a></li></ul></div>
   </div>
   <div class="fine"><span>Private website concept · Team and job-site photos from Taurus Irrigation's existing website; some service imagery is illustrative.</span><a href="https://www.taurusirrigation.com/" target="_blank" rel="noopener">Original Taurus website</a></div>
 </div></footer>'''
@@ -211,19 +212,29 @@ page("about.html", "about", "Our Story — Taurus Irrigation (concept)",
      "Taurus Irrigation is a locally owned, woman-owned irrigation company that has served Austin landscapes since 2007.", about)
 
 # ---------------------------------------------------------------- contact
-contact = hero("Contact us", "Let's get your yard on the schedule.",
-               "The best way to reach our team for repairs, new installations or redesigns is through our online request forms.",
-               "grass-dew.jpg", "", "center") + f'''
+contact = f'''<section class="intro"><div class="wrap split">
+  <div class="reveal">
+    <p class="eyebrow">Get in touch</p>
+    <h1>Contact us.</h1>
+    <p>The best way to contact our team for repairs, new installations, or redesign requests is through our online forms.</p>
+    <p>If you have used Taurus Irrigation in the past, be sure to choose the first option below for existing clients.</p>
+  </div>
+  <div class="hourscard reveal"><p class="eyebrow">Hours</p><p class="big">Monday – Friday<br>7:30am – 4:30pm CST</p><p>Licensed and insured (License #16729)<br>Austin, Texas</p></div>
+</div></section>
+
+<section class="teamshot"><img class="reveal" src="assets/photos/team-wide.jpg" alt="The four members of the Taurus Irrigation team standing together"></section>
+
 <section class="band"><div class="wrap">
   <div class="choices">
-    <a class="choice reveal" href="{NEW_CLIENT}" target="_blank" rel="noopener"><p class="eyebrow">New clients</p><h3>Request service</h3><p>Fill out our new client request form and we'll be in touch. We look forward to serving you for many years to come.</p><span class="link">Open the new client form</span></a>
-    <a class="choice reveal" href="{EXISTING_CLIENT}" target="_blank" rel="noopener"><p class="eyebrow">Existing clients</p><h3>Book through the client portal</h3><p>Used Taurus Irrigation before? Sign in to the client portal to schedule your appointment. Thank you for your repeat business.</p><span class="link">Open the client portal</span></a>
+    <a class="choice reveal" href="{EXISTING_CLIENT}" target="_blank" rel="noopener"><p class="eyebrow">Existing clients</p><h3>Schedule through the client portal</h3><p>If you are an existing client, please visit our client portal to schedule your appointment today. Thank you for your repeat business.</p><span class="link">Existing clients — open the client portal</span></a>
+    <a class="choice reveal" href="{NEW_CLIENT}" target="_blank" rel="noopener"><p class="eyebrow">New clients</p><h3>Fill out a new client request</h3><p>If you are a new client, please visit our client portal to fill out our new client request form. We look forward to serving you for many years to come.</p><span class="link">New clients — open the request form</span></a>
   </div>
+  <p class="also reveal">You are also welcome to contact us with any questions or requests by phone call, text, or email. We look forward to hearing from you today!</p>
   <div class="reach">
     <div class="reveal"><p class="eyebrow">Call</p><a href="tel:+15122330267">512.233.0267</a></div>
     <div class="reveal"><p class="eyebrow">Text</p><a href="sms:+15128831172">512.883.1172</a></div>
     <div class="reveal"><p class="eyebrow">Email</p><a href="mailto:info@taurusirrigation.com">info@taurusirrigation.com</a></div>
-    <div class="reveal"><p class="eyebrow">Hours</p><span>Monday – Friday<br>7:30 AM – 4:30 PM CST</span></div>
+    <div class="reveal"><p class="eyebrow">Hours</p><span>Monday – Friday<br>7:30am – 4:30pm CST</span></div>
   </div>
 </div></section>
 
