@@ -37,7 +37,7 @@ def header(active):
 
 
 TOUCH = '''<section class="touch" id="contact"><div class="wrap split">
-  <div class="reveal"><p class="eyebrow">Get in touch</p><h2>Make the most of your outdoors.</h2><p>Whether it's a repair, a new irrigation system or lighting that changes how you enjoy your garden, we'd love to hear from you.</p></div>
+  <div class="reveal"><p class="eyebrow both">Get in touch</p><h2>Make the most of your outdoors.</h2><p>Whether it's a repair, a new irrigation system or lighting that changes how you enjoy your garden, we'd love to hear from you.</p></div>
   <div class="reveal"><div class="stack">
     <a class="btn light" href="contact.html">New &amp; Existing Client Requests</a>
     <a class="btn ghost" href="tel:+15122330267">Call 512.233.0267</a>
@@ -222,7 +222,7 @@ page("about.html", "about", "Our Story — Taurus Irrigation (concept)",
 # ---------------------------------------------------------------- contact
 contact = f'''<section class="intro"><div class="wrap split">
   <div class="reveal">
-    <p class="eyebrow">Get in touch</p>
+    <p class="eyebrow both">Get in touch</p>
     <h1>Contact us.</h1>
     <p>The best way to contact our team for repairs, new installations, or redesign requests is through our online forms.</p>
     <p>If you have used Taurus Irrigation in the past, be sure to choose the first option below for existing clients.</p>
